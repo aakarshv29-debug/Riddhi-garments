@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Riddhi Sarees & Garments in West Vinod Nagar, Delhi. Premium sarees, lehengas, suits, private styling, video consultation, and WhatsApp shopping.">
+  <meta name="keywords" content="Riddhi Sarees, sarees in West Vinod Nagar, Delhi saree boutique, Indian ethnic wear, lehenga, designer sarees">
+  <meta name="theme-color" content="#6f4b2f">
+  <title>Riddhi Sarees & Garments | Luxury Indian Couture, Delhi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:wght@500;600;700&family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ClothingStore",
+      "name": "Riddhi Sarees & Garments",
+      "image": "assets/logo2.jpeg",
+      "telephone": "+919717534436",
+      "email": "contact@riddhisarees.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "C-113 Gali No-9, West Vinod Nagar",
+        "addressLocality": "Delhi",
+        "postalCode": "110092",
+        "addressCountry": "IN"
+      },
+      "openingHours": "Mo-Su 11:00-20:00"
+    }
+  </script>
+</head>
+<body>
+  <div class="page-loader" id="pageLoader" aria-hidden="true">
+    <div class="loader-mark">R</div>
+    <p>Riddhi Sarees</p>
+  </div>
+
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#home" data-route="home" aria-label="Riddhi Sarees home">
+      <span>Riddhi Sarees</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav-menu" id="navMenu" aria-label="Main navigation">
+      <a href="#collection" data-route="collection">Collection</a>
+      <a href="#consult" data-route="consult">Consult</a>
+      <a href="#registry" data-route="registry">Registry</a>
+      <a href="#visit" data-route="visit">Visit Us</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode">
+        <span></span>
+      </button>
+      <button class="cart-button" id="cartButton" type="button" aria-label="Open cart">
+        <span class="cart-icon">Bag</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="app">
+    <section class="page active" id="home" data-page="home">
+      <div class="hero">
+        <div class="fabric-layer" aria-hidden="true"></div>
+        <div class="golden-haze" aria-hidden="true"></div>
+        <div class="particles" id="particles" aria-hidden="true"></div>
+
+        <div class="hero-media reveal">
+          <img src="assets/WhatsApp Image 2026-05-07 at 22.24.08 (2).jpeg" alt="Riddhi Sarees floral couture saree" fetchpriority="high">
+        </div>
+
+        <div class="hero-content reveal">
+          <p class="eyebrow">The Pinnacle of Indian Couture</p>
+          <h1><span>Riddhi</span> Sarees &amp; Garments</h1>
+          <p class="location">West Vinod Nagar - Delhi</p>
+          <p class="hero-copy">Where centuries of craft meet the grace of the modern Indian woman. Each piece, a work of art. Each drape, a story.</p>
+          <div class="hero-actions">
+            <button class="btn primary" type="button" data-route="collection">Explore Collection</button>
+            <a class="btn ghost whatsapp-link" href="#" data-message="Hello Riddhi Sarees & Garments, I would like to inquire about your couture collection.">WhatsApp Inquiry</a>
+          </div>
+        </div>
+      </div>
+
+      <section class="section editorial-band reveal">
+        <p class="eyebrow">Delhi Boutique Craft</p>
+        <h2>Signature sarees, lehengas, and suits selected for celebrations that deserve a little ceremony.</h2>
+        <div class="mini-stats">
+          <span>Private styling</span>
+          <span>Video shopping</span>
+          <span>Master tailoring</span>
+        </div>
+      </section>
+
+      <section class="section split-feature reveal">
+        <div>
+          <p class="eyebrow">Recently Viewed</p>
+          <h2>Your Last Inspirations</h2>
+          <p>Pieces you open in quick view will appear here for a refined shopping flow.</p>
+        </div>
+        <div class="recent-strip" id="recentStrip"></div>
+      </section>
+    </section>
+
+    <section class="page" id="collection" data-page="collection">
+      <section class="section page-intro reveal">
+        <p class="eyebrow">Curated for You</p>
+        <h2>The Signature Collections</h2>
+        <p>Each ensemble in our atelier is selected for its craftsmanship, heritage, and enduring beauty.</p>
+      </section>
+
+      <section class="section shop-tools reveal">
+        <label class="search-wrap" for="searchInput">
+          <span>Search</span>
+          <input id="searchInput" type="search" placeholder="Find sarees, lehengas, suits..." autocomplete="off">
+        </label>
+        <div class="filter-tabs" id="filterTabs" aria-label="Product categories">
+          <button class="active" type="button" data-category="All">All</button>
+          <button type="button" data-category="Sarees">Sarees</button>
+          <button type="button" data-category="Bridal">Bridal</button>
+          <button type="button" data-category="Lehengas">Lehengas</button>
+          <button type="button" data-category="Suits">Suits</button>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      </section>
+
+      <section class="section testimonial-section reveal">
+        <div class="testimonial-card">
+          <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+          <div class="testimonial-slider" id="testimonialSlider"></div>
+        </div>
+      </section>
+
+      <section class="section checkout-preview reveal">
+        <p class="eyebrow">Smooth Checkout Flow</p>
+        <h2>Wishlist, bag, details, and WhatsApp confirmation in one calm flow.</h2>
+        <div class="checkout-steps">
+          <span>1. Curate</span>
+          <span>2. Confirm</span>
+          <span>3. Connect</span>
+        </div>
+      </section>
+    </section>
+
+    <section class="page" id="consult" data-page="consult">
+      <section class="section page-intro reveal">
+        <p class="eyebrow">Bespoke Experience</p>
+        <h2>Can't visit? Shop via Video Call.</h2>
+        <p>Experience the luxury of Riddhi Sarees from the comfort of your home. Our personal shoppers guide you through our latest collections in stunning detail.</p>
+      </section>
+
+      <section class="section feature-grid reveal">
+        <article class="feature-card">Real-time fabric and embroidery demonstration</article>
+        <article class="feature-card">Personalized styling advice for your body type</article>
+        <article class="feature-card">Priority delivery to Press Apartments &amp; nearby</article>
+        <article class="feature-card">Expert draping guidance over video</article>
+      </section>
+
+      <section class="section consult-cta reveal">
+        <div>
+          <p class="eyebrow">WhatsApp Personal Shopper</p>
+          <h2>Begin with a message. Continue with a curated video appointment.</h2>
+        </div>
+        <a class="whatsapp-panel whatsapp-link" href="#" data-message="Hello Riddhi Sarees & Garments, I want to shop via video call.">
+          <span class="wa-icon" aria-hidden="true">WA</span>
+          Start WhatsApp Consult
+        </a>
+      </section>
+    </section>
+
+    <section class="page" id="registry" data-page="registry">
+      <section class="section page-intro reveal">
+        <p class="eyebrow">In-Store Luxury</p>
+        <h2>Private Styling Session</h2>
+        <p>Experience personalized draping and styling with our experts. Book a one-on-one session to discover your perfect ensemble for life's grandest occasions.</p>
+      </section>
+
+      <section class="section feature-grid reveal">
+        <article class="feature-card">Expert Draping &amp; Saree Styling Assistance</article>
+        <article class="feature-card">Custom Color &amp; Fabric Matching</article>
+        <article class="feature-card">Prioritized In-Store Private Service</article>
+        <article class="feature-card">In-House Master Tailoring &amp; Alterations</article>
+      </section>
+
+      <section class="section boutique-frame reveal">
+        <img src="assets/riidhi.jpeg" alt="Riddhi Sarees and Garments boutique storefront" loading="lazy" decoding="async">
+      </section>
+
+      <section class="section center-cta reveal">
+        <a class="btn primary whatsapp-link" href="#" data-message="Hello Riddhi Sarees & Garments, I want to book a private styling session.">Book a Session</a>
+      </section>
+    </section>
+
+    <section class="page" id="visit" data-page="visit">
+      <section class="section visit-hero reveal">
+        <div>
+          <p class="eyebrow">Visit Us</p>
+          <h2>Riddhi Sarees &amp; Garments</h2>
+          <p>Redefining elegance for the modern woman of Delhi. The finest selection of designer sarees, lehengas, and suits near Press Apartments, West Vinod Nagar.</p>
+        </div>
+        <img src="assets/logo2.jpeg" alt="Riddhi Sarees and Garments logo" loading="lazy" decoding="async">
+      </section>
+
+      <section class="section visit-grid reveal">
+        <div class="details-card">
+          <h3>Boutique Details</h3>
+          <p>C-113 Gali No-9, West Vinod Nagar, Delhi-110092<br>(Near Press Apartments)</p>
+          <p><a href="tel:+919717534436">+91 97175 34436</a></p>
+          <p><a href="mailto:contact@riddhisarees.com">contact@riddhisarees.com</a></p>
+          <p>Mon-Sun: 11:00 AM - 8:00 PM</p>
+        </div>
+
+        <div class="social-card">
+          <p class="eyebrow">Follow Our Journey</p>
+          <div class="social-links">
+            <a href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram">
+              <span>IG</span>
+            </a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noreferrer" aria-label="Facebook">
+              <span>FB</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer reveal">
+    <div class="footer-divider" aria-hidden="true"></div>
+    <p>&copy; 2026 Riddhi Sarees &amp; Garments</p>
+    <p>Designed for Excellence - West Vinod Nagar, Delhi</p>
+  </footer>
+
+  <a class="floating-whatsapp whatsapp-link" href="#" aria-label="Chat with Riddhi Sarees on WhatsApp" data-message="Hello Riddhi Sarees & Garments, I would like to inquire.">
+    <span>WA</span>
+  </a>
+
+  <div class="modal" id="quickModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel">
+      <button class="modal-close" type="button" data-close-modal aria-label="Close quick view">Close</button>
+      <div class="modal-image-wrap" id="modalImageWrap">
+        <img id="modalImage" src="" alt="">
+      </div>
+      <div class="modal-copy">
+        <p class="eyebrow" id="modalCategory"></p>
+        <h3 id="modalTitle"></h3>
+        <p id="modalDesc"></p>
+        <div class="modal-actions">
+          <button class="btn primary" type="button" id="modalCart">Add to Bag</button>
+          <button class="btn ghost" type="button" id="modalWishlist">Wishlist</button>
+        </div>
+        <div class="related-list" id="relatedList"></div>
+      </div>
+    </div>
+  </div>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="Shopping bag">
+    <div class="cart-head">
+      <h3>Your Bag</h3>
+      <button type="button" id="closeCart" aria-label="Close cart">Close</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-flow">
+      <div class="checkout-steps compact">
+        <span>Bag</span>
+        <span>Details</span>
+        <span>Confirm</span>
+      </div>
+      <input id="customerName" type="text" placeholder="Name">
+      <input id="customerPhone" type="tel" placeholder="Phone">
+      <textarea id="customerNote" rows="3" placeholder="Occasion, delivery area, preferred time"></textarea>
+      <button class="btn primary" type="button" id="checkoutWhatsApp">Confirm on WhatsApp</button>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
